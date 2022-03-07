@@ -23,7 +23,7 @@ On the widget's bottom, you will find a link to access the web-app in a internet
 
 You can now open this link in another device (example: Tablet) and use it. It will update the output data, which you can see in real time on the `layout/stage_strike` layout.
 
-Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup.
+Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup. For this you can use any online service such as bit.ly or others.
 
 ## Extra features
 
