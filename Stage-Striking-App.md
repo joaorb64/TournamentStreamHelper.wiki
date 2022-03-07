@@ -1,1 +1,17 @@
-a
+First of all, make sure you have downloaded the game's basic data and stage icons from the asset downloader.
+
+### Setting a ruleset
+
+Whenever you select a game, in the `Scoreboard` widget, there is a `Stages` tab. Here, you can select a predefined ruleset from the top (It has all rulesets for the selected game on SmashGG and your own custom rulesets).
+
+On the main widget area, you can also customize your own ruleset and save it using the buttons at the bottom.
+
+### Using the app
+
+On the widget's bottom, you will find a link to access the web-app in a internet browser. This link is your computer's IP in your local network, which means that only devices connected to the **same network** can access it.
+
+You can now open this link in another device (example: Tablet) and use it. It will update the output data, which you can see in real time on the `layout/stage_strike` layout.
+
+Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup.
+
+The rulesets are stored in the `user_data/rulesets.json` file.
