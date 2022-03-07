@@ -13,6 +13,21 @@
 
 Note: All games have one asset pack that has the basic data needed to use that game. Some also have Stage assets that are needed to use the stage strike related features.
 
-### I'm streaming a tournament (not playing)
+### Streaming a tournament
 
-### I'm streaming my own run in a tournament
+* On the top, select `Set Tournament`
+* Paste the link to your tournament as prompted
+
+The program will auto-detect the game and get tournament and entrant data in the background.
+
+From now on, you can either:
+* Use the `Select set` button
+* Use the `Get stream set` button
+* Manually fill in data, even though player data is automatically downloaded for auto-completition
+
+### Streaming your own run in a tournament
+
+* On the top, set your `SmashGG ID`
+* Click the button to get tournament & set from SmashGG
+
+If the tournament uses another tournament provider, you may `Set Tournament` and then use the button at the bottom to set your user and automatically get your current set.
