@@ -6,6 +6,9 @@ There are sample overlays located in the `/layout/` directory. In OBS, add a Bro
 - Make sure to set the browser element to hide when inactive and reload on scene change, or else you will get a quick flicker when the scene is changed, or the elements won't animate again on scene change
 
 ## Complete overlays 
+
+Note: Not all overlays support doubles/teams or games where you select multiple characters.
+
 ### scoreboard
 
 Straightforward scoreboard. Has different HTMLs with differences in the overall layout. You can edit the HTML files to remove icons you don't want displayed, such as country flag, online user avatar, etc.
