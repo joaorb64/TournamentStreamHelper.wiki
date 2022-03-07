@@ -1,2 +1,28 @@
-## test
-## test2
+# Included layouts
+
+There are sample overlays located in the `/layout/` directory. In OBS, add a Browser element, select local file, then select one of the `.html` in the subdirectories.
+
+- Make sure to set the window size to 1920x1080 for the overlay samples
+- Make sure to set the browser element to hide when inactive and reload on scene change, or else you will get a quick flicker when the scene is changed, or the elements won't animate again on scene change
+
+## Complete overlays 
+### scoreboard
+### scoreboard_simple
+### scoreboard_4by3
+### versus_screen_data
+### versus_screen_square
+### ruleset
+
+## Widgets
+### stage_strike
+### map
+### character_gallery
+### character_line
+
+## Using OBS directly (or integrating with your existing layout)
+
+When you use the program, a directory `out` is created in the program's directory, containing the current program data. In OBS, when you create a `text` element, in its `properties`, there is an option to load the text from a text file. Redirect text elements to the text files and the images from `out` to have your overlay synced with the program's output.
+
+### Tips
+
+- In OBS you can select any element and use `Edit > Transform > Edit Transform (Ctrl+E)`. There you can set up the absolute position and size for your elements. There are alignment options and bounding box options so that when a player's name would overflow your layout the font gets smaller instead. Also works for images, where you can reserve a space, and the image will fit that space independent of image size or proportions
