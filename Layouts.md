@@ -35,9 +35,20 @@ This overlay was mostly intended for printing, but you can just screenshot it or
 
 ## Widgets
 ### stage_strike
+
+Shows the current stage strike state. You may have to either load a set with this data or open the stage strike app for anything to show up. Experiment with different window sizes as the number of rows/columns will adapt to it (i.e. 2000x2000, 1000x1000, 500x500, ...).
+
 ### map
+
+Shows a map with each player's location and distance/estimated ping. The ping estimation is made using data from [wondernetwork](https://wondernetwork.com/) along with some distance to ping estimation formula I found on Reddit (lol). This is a very rough estimate, so take it easy.
+
 ### character_gallery
+
+For multi-character games, this overlay will alternate between the player's selected characters.
+
 ### character_line
+
+For multi-character games, this overlay will show the player's selected characters in a line, adapting to the browser element size.
 
 ## Using OBS directly (or integrating with your existing layout)
 
