@@ -1,1 +1,33 @@
 Welcome to the TournamentStreamHelper wiki!
+
+## TournamentStreamHelper
+
+TournamentStreamHelper, or TSH for short, is a software to help you stream game tournaments!
+
+
+## Main features
+
+* Update stream information without messing up your OBS setup
+* Automatically fills in: 
+  * player information
+  * match data ("grand finals", etc)
+  * tournament data (name, entrants, etc)
+  * character selection
+  * stage strike data
+
+* For TOs:
+  * Set selection from a list of available sets
+  * Automatically get current stream set
+
+* For Competitors:
+  * Automatically keep track of your current set, so you can stream focusing on the game and never having to touch the program
+
+* Comes with animated overlays for a quick start
+* Outputs all data so you can also use with your own overlays in OBS
+
+## Supported tournament providers
+
+* smash.gg
+* challonge
+
+More providers can be supported in the future if there's enough interest.
