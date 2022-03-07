@@ -1,6 +1,8 @@
 
 ![image](https://user-images.githubusercontent.com/7636440/157091943-e57db79e-6fc8-4dc0-85bb-58341b30d9c2.png)
 
+![image](https://user-images.githubusercontent.com/7636440/157092990-ea1832b7-1a5c-42d2-8503-efbed40c3504.png)
+
 
 ## Usage
 
@@ -19,6 +21,15 @@ On the widget's bottom, you will find a link to access the web-app in a internet
 You can now open this link in another device (example: Tablet) and use it. It will update the output data, which you can see in real time on the `layout/stage_strike` layout.
 
 Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup.
+
+## Extra features
+
+There is an included layout in `layout/ruleset` that shows the current configured ruleset.
+
+This layout is intended for printing, but you can also use it to share the ruleset on social media or edit the HTML/CSS to create a more stylized final image.
+
+![image](https://user-images.githubusercontent.com/7636440/157093063-a3f8800f-bfaf-4aa6-9e36-1ede8958367b.png)
+
 
 ## Troubleshooting
 
