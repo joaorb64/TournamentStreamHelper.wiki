@@ -1,3 +1,5 @@
+## Usage
+
 First of all, make sure you have downloaded the game's basic data and stage icons from the asset downloader.
 
 ### Setting a ruleset
@@ -14,4 +16,8 @@ You can now open this link in another device (example: Tablet) and use it. It wi
 
 Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup.
 
-The rulesets are stored in the `user_data/rulesets.json` file.
+## Troubleshooting
+
+On Windows, when you first open the program, it asks you for network permissions. If you didn't provide it enough permissions, the program will not be able to host the page and the app will not load from the URL. In that case, you will have to edit your network permissions.
+
+The rulesets are stored in the `user_data/rulesets.json` file. If you have any issues with rulesets, you can also manually check and edit this file.
