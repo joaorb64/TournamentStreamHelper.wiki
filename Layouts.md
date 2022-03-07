@@ -7,11 +7,28 @@ There are sample overlays located in the `/layout/` directory. In OBS, add a Bro
 
 ## Complete overlays 
 ### scoreboard
+
+Straightforward scoreboard. Has different HTMLs with differences in the overall layout. You can edit the HTML files to remove icons you don't want displayed, such as country flag, online user avatar, etc.
+
 ### scoreboard_simple
+
+Designed for Smash Ultimate, also supports doubles.
+
 ### scoreboard_4by3
+
+Designed for 4:3 games, with elements on the sides. You can replace the background image with your own to quickly customize it.
+
 ### versus_screen_data
+
+Gets recent sets between players from SmashGG for the currently selected game, and also has a map display. The js can be edited to use different assets, and you can also change the HTML to use the default map widget on the iframe, which contains distance and estimated ping between players. You can replace the background image with your own to quickly customize it.
+
 ### versus_screen_square
+
+The js can be edited to use different assets. You can replace the background image with your own to quickly customize it.
+
 ### ruleset
+
+This overlay was mostly intended for printing, but you can just screenshot it or even edit the HTML/CSS to use it as a ruleset image generator of sorts.
 
 ## Widgets
 ### stage_strike
