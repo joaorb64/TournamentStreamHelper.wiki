@@ -10,6 +10,9 @@ First of all, make sure you have downloaded the game's basic data and stage icon
 
 ### Setting a ruleset
 
+![image](https://user-images.githubusercontent.com/7636440/157095796-cb1e5a23-ef71-40c9-ae25-5889fd93fef4.png)
+
+
 Whenever you select a game, in the `Scoreboard` widget, there is a `Stages` tab. Here, you can select a predefined ruleset from the top (It has all rulesets for the selected game on SmashGG and your own custom rulesets).
 
 On the main widget area, you can also customize your own ruleset and save it using the buttons at the bottom.
