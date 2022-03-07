@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/7636440/157091943-e57db79e-6fc8-4dc0-85bb-58341b30d9c2.png)
+
+
 ## Usage
 
 First of all, make sure you have downloaded the game's basic data and stage icons from the asset downloader.
