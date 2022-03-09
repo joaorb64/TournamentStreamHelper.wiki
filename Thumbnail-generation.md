@@ -1,4 +1,4 @@
-![thumb-2022-03-06-21-16-39](https://user-images.githubusercontent.com/1964201/157493244-1f464a60-c08b-4c91-8043-6cb6b37ae9e7.png)
+![thumb-2022-03-09-17-45-23](https://user-images.githubusercontent.com/1964201/157500269-ad9fb146-7f61-4087-876e-f1da71c45846.png)
 *Example of thumbnail for The King of Fighters XV*
 
 TournamentStreamHelper 4.0 comes with a script capable of automatically generating thumbnails for your various VODs using the information currently loaded into the software.
@@ -53,3 +53,9 @@ Here are a few tips we can give you to help you with creating your own templates
 - We recommend using a 16/9 aspect ratio for both your foreground and background designs in order to match standard UI elements from various websites
 - We recommend keeping the same aspect ratio for the foreground and the background
 - The foreground, horizontal separator and vertical separator need to be transparent PNG files
+
+# Thumbnail examples
+![thumb-2022-03-09-10-56-50](https://user-images.githubusercontent.com/1964201/157500400-05c59545-4ee8-471c-abb5-41447a5e474e.png)
+*Example of thumbnail for Doubles in Rivals of Aether*
+![thumb-2022-03-09-17-51-11](https://user-images.githubusercontent.com/1964201/157501355-1dedb46f-d914-4ffc-b5a7-c903c93fe196.png)
+*Example of thumbnail for a Crew Battle scenario in ARMS. Notice how the generator uses team names instead.*
