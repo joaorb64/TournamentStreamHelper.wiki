@@ -4,6 +4,7 @@ Welcome to the TournamentStreamHelper wiki!
 
 TournamentStreamHelper, or TSH for short, is a software to help you stream game tournaments!
 
+![Captura de tela de 2022-03-09 17-23-37](https://user-images.githubusercontent.com/7636440/157530720-2393803b-ea91-4263-97ed-cf67476fedc1.png)
 
 ## Main features
 
