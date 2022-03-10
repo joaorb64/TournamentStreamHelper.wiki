@@ -1,4 +1,5 @@
 ![thumb-2022-03-09-17-45-23](https://user-images.githubusercontent.com/1964201/157500269-ad9fb146-7f61-4087-876e-f1da71c45846.png)
+
 *Example of thumbnail for The King of Fighters XV*
 
 TournamentStreamHelper 4.0 comes with a script capable of automatically generating thumbnails for your various VODs using the information currently loaded into the software.
@@ -18,8 +19,11 @@ The script itself currently is not part of the TournamentStreamHelper UI, and th
 # Using the thumbnail generator script
 
 Once the prerequisites are met, you can now run start using the thumbnail generator script. To do so, open TournamentStreamHelper, load an asset pack and input data for the two players' names and characters, as well as phase and round names, as shown below:
+
 ![Screenshot_677](https://user-images.githubusercontent.com/1964201/157496200-00a6e28f-50ce-4383-8937-cc062a24cdf4.png)
+
 *Note: Teams are also supported by the script*
+
 In order to generate a thumbnail from this data, you can then navigate to the install directory of TournamentStreamHelper and open the `scripts` folder, then follow the instructions below:
 - On Windows: Run the `generate_thumbnail.bat` file
 - On Linux: Run the following command in a terminal based in the `scripts` folder: `python3 ./generate_thumbnail.py`
@@ -56,6 +60,9 @@ Here are a few tips we can give you to help you with creating your own templates
 
 # Thumbnail examples
 ![thumb-2022-03-09-10-56-50](https://user-images.githubusercontent.com/1964201/157500400-05c59545-4ee8-471c-abb5-41447a5e474e.png)
+
 *Example of thumbnail for Doubles in Rivals of Aether*
+
 ![thumb-2022-03-09-17-51-11](https://user-images.githubusercontent.com/1964201/157501355-1dedb46f-d914-4ffc-b5a7-c903c93fe196.png)
+
 *Example of thumbnail for a Crew Battle scenario in ARMS. Notice how the generator uses team names instead.*
