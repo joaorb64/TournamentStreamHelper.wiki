@@ -29,6 +29,8 @@ In order to generate a thumbnail from this data, you can then navigate to the in
 - On Linux: Run the following command in a terminal based in the `scripts` folder: `python3 ./generate_thumbnail.py`
 Once you've done this, your thumbnail should be available in the `out/thumbnails` folder in both JPG and PNG formats.
 
+Please note that the thumbnail generation script is capable of using eyesight data in order to position the assets in the thumbnail
+
 # Customizing the generated thumbnail
 
 **WARNING: Any change on the contents of the `scripts` folder may be overwritten when updating TournamentStreamHelper**
