@@ -70,3 +70,6 @@ Here are a few tips we can give you to help you with creating your own templates
 ![thumb-2022-03-09-17-51-11](https://user-images.githubusercontent.com/1964201/157501355-1dedb46f-d914-4ffc-b5a7-c903c93fe196.png)
 
 *Example of thumbnail for a Crew Battle scenario in ARMS. Notice how the generator uses team names instead.*
+
+![thumb-2022-03-14-22-05-03](https://user-images.githubusercontent.com/1964201/158268996-cbbdb0e4-c949-40c3-924c-bd91c341129a.png)
+*Example of thumbnail for Tekken Tag Tournament 2, a team-based game with ratio systems*
