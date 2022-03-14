@@ -50,7 +50,7 @@ You can change the behavior of the thumbnail generator by editing the following 
 | `separator_h_path` | `str` | `./thumbnail_base/separator_h.png` | Path to the image used for horizontal separators (Should be a transparent PNG file) |
 | `separator_v_path` | `str` | `./thumbnail_base/separator_v.png` | Path to the image used for vertical separators (Should be a transparent PNG file) |
 | `icon_path` | `str` | `../assets/icons/icon.png` | Path to the tournament's logo or icon (Should be a transparent PNG file) |
-| `font_list` | `list(str)` | `["../assets/font/OpenSans/OpenSans-Bold.ttf",` `"../assets/font/OpenSans/OpenSans-Semibold.ttf"]` | Path to fonts used by the script. The first value in the list refers to the font used for the player names, while the second refers to the font used for match text |
+| `font_list` | `list(str)` | `["../assets/font/OpenSans/OpenSans-Bold.ttf",` `"../assets/font/OpenSans/OpenSans-Semibold.ttf"]` | Path to fonts used by the script. The first value in the list refers to the font used for the player names, while the second refers to the font used for match text. *Note: You can use either local fonts or direct URLs to distant fonts* |
 
 ## Editing the templates
 
