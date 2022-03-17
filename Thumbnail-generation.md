@@ -47,8 +47,8 @@ You can change the behavior of the thumbnail generator by editing the following 
 | `used_assets` | `str` | `full` | Type of assets used for the thumbnail (Eyesight data will be used to reposition the asset if available) |
 | `foreground_path` | `str` | `./thumbnail_base/foreground.png` | Path to the image used as a foreground template (Should be a transparent PNG file) |
 | `background_path` | `str` | `./thumbnail_base/background.png` | Path to the image used as a foreground template |
-| `separator_h_path` | `str` | `./thumbnail_base/separator_h.png` | Path to the image used for horizontal separators (Should be a transparent PNG file) |
-| `separator_v_path` | `str` | `./thumbnail_base/separator_v.png` | Path to the image used for vertical separators (Should be a transparent PNG file) |
+| `separator_color_code` | `tuple(int)` or `str` | `(127, 127, 127)` | Color of the separators used for team battles and multi-character games |
+| `separator_width` | `int` | `5` | Width of the separators used for team battles and multi-character games |
 | `main_icon_path` | `str` | `../assets/icons/icon.png` | Path to the tournament's logo or icon (Should be a transparent PNG file). This icon is displayed in the top middle of the thumbnail. |
 | `side_icon_list` | `list(str)` | `["", ""]` | Path to additional icons to be displayed respectively on the top left and top right corners of the thumbnail (Should be transparent PNG files) |
 | `font_list` | `list(str)` | `["../assets/font/OpenSans/OpenSans-Bold.ttf",` `"../assets/font/OpenSans/OpenSans-Semibold.ttf"]` | Path to fonts used by the script. The first value in the list refers to the font used for the player names, while the second refers to the font used for match text.  *Note: You can use either local fonts or direct URLs to remote fonts* |
