@@ -73,3 +73,6 @@ Here are a few tips we can give you to help you with creating your own templates
 
 ![thumb-2022-03-14-22-05-03](https://user-images.githubusercontent.com/1964201/158268996-cbbdb0e4-c949-40c3-924c-bd91c341129a.png)
 *Example of thumbnail for Tekken Tag Tournament 2, a team-based game with ratio systems*
+
+![Ky-vs-Kliff-2022-03-20-22-45-07](https://user-images.githubusercontent.com/1964201/159189508-6956c9f9-c7b5-4fee-b8f4-84780afff8da.png)
+*Example of thumbnail for Guilty Gear -STRIVE-, where we are using a different font and disabling phase display*
