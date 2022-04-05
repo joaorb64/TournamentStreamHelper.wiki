@@ -80,6 +80,12 @@ The thumbnail generator can be customized in various ways using the options in t
 | :--: | :-- |
 | Open File Explorer after generation? | If enabled, the software will open the `out/thumbnails` folder in your File Explorer after generating a thumbnail. If disabled, a simple message window notifying the user is opened instead. |
 
+### Other
+
+| Setting name | Description |
+| :--: | :-- |
+| Reset to defaults | Resets all of the thumbnail generator settings back to default |
+
 ## Editing the templates
 
 Included with the TournamentStreamHelper are templates for the foreground and background elements of the thumbnail. While the PNG files are used by the software itself, feel free to use the PSD files as a base to get an idea of the position and size of the various elements of the thumbnail and create your own design.
