@@ -23,7 +23,7 @@ Please note that the thumbnail generation feature is capable of using eyesight d
 
 The thumbnail generator can be customized in various ways using the options in the Thumbnail Settings tab. This tab will also allow you to preview your changes
 
-![Screenshot_698](https://user-images.githubusercontent.com/1964201/161384498-85b75210-9d41-4626-a9cf-654cc40a3f2a.png)
+![Screenshot_704](https://user-images.githubusercontent.com/1964201/161804193-153b7db6-fed4-46b2-89c4-26d553576343.png)
 
 ### Image
 
@@ -63,6 +63,10 @@ The thumbnail generator can be customized in various ways using the options in t
 | :--: | :-- |
 | Tag font | Sets the font for player tags |
 | Phase font | Sets the font for phase/match display in the bottom middle section of the thumbnail |
+| *Font name* | *Sets the font* |
+| *Font type* | *Sets which variant of the font should be used* |
+| *Font color* | *Sets the text color* |
+| *Font outline* | *Enables/Disables the outline and sets its color* |
 
 ### Asset Pack
 
