@@ -31,6 +31,8 @@ The thumbnail generator can be customized in various ways using the options in t
 | Foreground | Select a foreground template (Should be a PNG file) |
 | Background | Select a background image (Should be a PNG or JPG file) |
 
+*NB: Foreground and Background templates are available as PSD files in [`assets/thumbnail_base`](https://github.com/joaorb64/TournamentStreamHelper/tree/main/assets/thumbnail_base), feel free to use those to get started
+
 ### Custom Icon
 
 | Setting name | Description |
