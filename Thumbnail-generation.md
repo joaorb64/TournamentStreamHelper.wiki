@@ -8,8 +8,7 @@ TournamentStreamHelper 4.3 and later versions come with an option to generate th
 
 Using the thumbnail generator is very straightforward. To do so, open TournamentStreamHelper, load a game and input data for the two players' names and characters, as well as phase and round names, as shown below:
 
-![Screenshot_697](https://user-images.githubusercontent.com/1964201/161384398-ab80e963-9139-400f-a4f2-597f66345abe.png)
-
+![Screenshot_712](https://user-images.githubusercontent.com/1964201/162973680-70dd0fd3-e4da-4c59-87ee-bf8fb73ce90b.png)
 
 *Note: Teams are also supported by the generator*
 
@@ -85,6 +84,7 @@ The thumbnail generator can be customized in various ways using the options in t
 | Setting name | Description |
 | :--: | :-- |
 | Reset to defaults | Resets all of the thumbnail generator settings back to default |
+| Update preview | Updates the thumbnail preview manually using the data provided in the scoreboard tab |
 
 ## Editing the templates
 
