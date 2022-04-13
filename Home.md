@@ -16,7 +16,7 @@ TournamentStreamHelper, or TSH for short, is a software to help you stream game 
   * character selection
   * stage strike data
 * For games that use _stage striking_, there's also an included **web-app for stage striking** on offline tournaments
-* Download game assets within the program from a huge assets database, without the need for any extra configuration to use them
+* Download game assets within the program from a huge assets database, without the need for any extra configuration to use them ([See the list of supported games here](https://joaorb64.github.io/StreamHelperAssets/#))
 
 * For TOs:
   * Set selection from a list of available sets
