@@ -57,6 +57,7 @@ The thumbnail generator can be customized in various ways using the options in t
 | Sponsors? | If enabled, the player names will be accompanied by their respective sponsors (Ignored if "Team names?" is on) |
 | Flip P1 assets? | If enabled, the character assets for the Player 1 side will be flipped horizontally |
 | Flip P2 assets? | If enabled, the character assets for the Player 2 side will be flipped horizontally |
+| Zoom | Sets the level of zoom to be used for the assets (This setting is game-dependent) |
 
 ### Fonts
 
