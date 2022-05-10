@@ -5,6 +5,10 @@ There are sample overlays located in the `/layout/` directory. In OBS, add a Bro
 - Make sure to set the window size to 1920x1080 for the overlay samples
 - Make sure to set the browser element to hide when inactive and reload on scene change, or else you will get a quick flicker when the scene is changed, or the elements won't animate again on scene change
 
+### Theming
+
+All overlays access the CSS variables in `/layout/main.css`. It defines things like font, border-radius, background colors, text color, player colors, etc. When theming, you might wanna start from this one. There are also some alternative themes commented out, so you can just uncomment them to apply these themes.
+
 ## Complete overlays 
 
 Note: Not all overlays support doubles/teams or games where you select multiple characters.
