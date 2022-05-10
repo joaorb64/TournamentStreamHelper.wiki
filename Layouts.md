@@ -11,21 +11,14 @@ Note: Not all overlays support doubles/teams or games where you select multiple 
 
 ### scoreboard
 
-<details><summary>SSBU</summary>
+<details><summary>Designs for multiple games</summary>
 
-![Screenshot 2022-03-09 16-59-57](https://user-images.githubusercontent.com/7636440/157530914-dcbb1232-a946-45ed-94b2-cef8992f56d7.png)
+![Screenshot 2022-04-28 20-13-03](https://user-images.githubusercontent.com/7636440/167516941-d232ff0c-f583-4fec-bb4c-8f43d65438ef.png)
+![Screenshot 2022-04-28 20-17-26](https://user-images.githubusercontent.com/7636440/167516972-5b939029-9b85-470e-91c3-4fafd183c783.png)
+![Screenshot 2022-04-28 20-17-10](https://user-images.githubusercontent.com/7636440/167516975-d0ac35d8-fefa-4345-9f95-2ec23fdfa348.png)
+![Screenshot 2022-04-28 20-13-38](https://user-images.githubusercontent.com/7636440/167516981-e5ffb835-d5e9-4303-ab1b-734311efcdb7.png)
+![Screenshot 2022-04-28 20-13-21](https://user-images.githubusercontent.com/7636440/167516990-7e6fdfd1-1848-4f60-920e-54312d615884.png)
 
-</details>
-
-<details><summary>SFV</summary>
-
-![Screenshot 2022-03-09 17-03-59](https://user-images.githubusercontent.com/7636440/157530950-516242e4-3ea3-4077-9683-bd288b977a52.png)
-
-</details>
-
-<details><summary>KOF XV</summary>
-
-![Screenshot 2022-03-09 17-04-15](https://user-images.githubusercontent.com/7636440/157530966-f2e6ca69-ec81-4142-b4d8-d989173ae48d.png)
 
 </details>
 
@@ -35,65 +28,43 @@ Straightforward scoreboard. Has different HTMLs with differences in the overall 
 
 Designed for Smash Ultimate, also supports doubles.
 
-<details><summary>Singles</summary>
+<details><summary>Preview</summary>
 
-![Screenshot 2022-03-09 17-05-03](https://user-images.githubusercontent.com/7636440/157532482-7b9a37fb-556a-4d2a-b557-e4377d77b80c.png)
+![Screenshot 2022-04-28 20-13-51](https://user-images.githubusercontent.com/7636440/167517051-60e2ab4b-5c91-4469-b18b-36ba61c1149c.png)
+![Screenshot 2022-04-28 20-31-15](https://user-images.githubusercontent.com/7636440/167517090-ff6aac2b-59ec-4b00-b8d6-07197ee2636a.png)
 
-</details>
-
-<details><summary>Doubles</summary>
-
-![Screenshot 2022-03-09 17-04-47](https://user-images.githubusercontent.com/7636440/157532461-c0b8f6ed-48c3-4259-9211-10e91ced0656.png)
 
 </details>
 
 ### scoreboard_4by3
 
-Designed for 4:3 games, with elements on the sides. You can replace the background image with your own to quickly customize it.
+Designed for 4:3 games, with elements on the sides. Has variations for adding player cameras instead of characters on the sides.
 
-<details><summary>Example</summary>
+<details><summary>Preview</summary>
 
-![Screenshot 2022-03-09 17-00-49](https://user-images.githubusercontent.com/7636440/157532610-68275dd1-7ca2-49d6-ac19-0a9809d80372.png)
-
-</details>
-
-### versus_screen_data
-
-Gets recent sets between players from SmashGG for the currently selected game, and also has a map display. The js can be edited to use different assets, and you can also change the HTML to use the default map widget on the iframe, which contains distance and estimated ping between players. You can replace the background image with your own to quickly customize it.
-
-<details><summary>Example</summary>
-
-![Screenshot 2022-03-09 16-59-28](https://user-images.githubusercontent.com/7636440/157532758-256bbe15-060c-4816-96ac-fac5cf0c57e3.png)
+![Screenshot 2022-04-28 20-15-19](https://user-images.githubusercontent.com/7636440/167517151-ebe390c5-916e-4fda-9241-974a01b136ff.png)
 
 </details>
 
-### versus_screen_square
+### versus_screen
 
-The js can be edited to use different assets. You can replace the background image with your own to quickly customize it.
+Shows characters and player data on both sides.
 
-<details><summary>Example 1 - Smash Ultimate mural arts</summary>
+Ideally used together with other widgets, such as `recent_sets`, `stage_strike`, `map` (add each one as a separate element in OBS and arrange them as you like)
 
-![Screenshot 2022-03-09 17-11-34](https://user-images.githubusercontent.com/7636440/157532848-830e1650-1151-4a3a-ab25-033029d851a7.png)
+<details><summary>Preview</summary>
 
-</details>
-
-<details><summary>Example 2 - Smash Ultimate webms</summary>
-
-![Screenshot 2022-03-09 17-11-14](https://user-images.githubusercontent.com/7636440/157532920-417b3af5-5b2e-4879-a7d8-88a372f9374a.png)
-
-</details>
-
-<details><summary>Example 3 - multiple characters</summary>
-
-![Screenshot 2022-03-09 17-13-11](https://user-images.githubusercontent.com/7636440/157532979-71146321-695a-4ca5-b9c7-dd0dc456a2d0.png)
+![Screenshot 2022-04-28 20-22-22](https://user-images.githubusercontent.com/7636440/167524706-3222ba0d-1e0b-49a1-b28f-4d1efe9f643d.png)
 
 </details>
 
 ### ruleset
 
-This overlay was mostly intended for printing, but you can just screenshot it or even edit the HTML/CSS to use it as a ruleset image generator of sorts.
+Shows the current ruleset configuration. Has a separate simpler HTML, intended for printing.
 
-<details><summary>Example</summary>
+<details><summary>Preview</summary>
+
+![Screenshot 2022-04-28 20-20-35](https://user-images.githubusercontent.com/7636440/167524988-59e0e079-68d0-40c7-9c9b-a7928cb96922.png)
 
 ![Captura de tela de 2022-03-07 15-09-31](https://user-images.githubusercontent.com/7636440/157533061-78143327-2517-4a54-998a-58ebcf4cbb0d.png)
 
@@ -102,7 +73,7 @@ This overlay was mostly intended for printing, but you can just screenshot it or
 ## Widgets
 ### stage_strike
 
-Shows the current stage strike state. You may have to either load a set with this data or open the stage strike app for anything to show up. Experiment with different window sizes as the number of rows/columns will adapt to it (i.e. 2000x2000, 1000x1000, 500x500, ...).
+Shows the current stage strike state. You may have to either load a set with this data or open the stage strike app once for anything to show up. Experiment with different window sizes as the number of rows/columns will adapt to it (i.e. 2000x2000, 1000x1000, 500x500, ...).
 
 <details><summary>Example</summary>
 
@@ -122,11 +93,11 @@ Shows a map with each player's location and distance/estimated ping. The ping es
 
 ### character_gallery
 
-For multi-character games, this overlay will alternate between the player's selected characters.
+For multi-character games, this overlay will alternate between the player's selected characters. Can also be used on OBS to show character images centered on their eyes when the asset supports it.
 
 ### character_line
 
-For multi-character games, this overlay will show the player's selected characters in a line, adapting to the browser element size.
+For multi-character games, this overlay will show the player's selected characters in a line, adapting to the browser element size. Can also be used on OBS to show character images centered on their eyes when the asset supports it.
 
 ## Using OBS directly (or integrating with your existing layout)
 
