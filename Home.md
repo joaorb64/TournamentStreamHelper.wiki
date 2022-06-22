@@ -27,10 +27,11 @@ TournamentStreamHelper, or TSH for short, is a software to help you stream game 
 
 * Comes with animated overlays for a quick start
 * Outputs all data so you can also use with your own overlays in OBS
+* Includes a customizable [thumbnail generator](https://github.com/joaorb64/TournamentStreamHelper/wiki/Thumbnail-generation)
 
 ## Supported tournament providers
 
-* smash.gg
+* start.gg
 * challonge
 
 More providers can be supported in the future if there's enough interest.
