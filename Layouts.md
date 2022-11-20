@@ -121,7 +121,7 @@ When you use the program, a directory `out` is created in the program's director
 
 <details><summary>Example</summary>
 
-![Screenshot_1000](https://user-images.githubusercontent.com/1964201/202926731-9042b3b2-e3d4-46fe-96ab-0fa0d93adc90.png)
+![Screenshot_1002](https://user-images.githubusercontent.com/1964201/202926911-51bb5a34-9d8d-4206-8cc9-c9bad8731329.png)
 
 </details>
 
