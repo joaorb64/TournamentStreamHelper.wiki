@@ -110,3 +110,4 @@ When you use the program, a directory `out` is created in the program's director
 ### Tips
 
 - In OBS you can select any element and use `Edit > Transform > Edit Transform (Ctrl+E)`. There you can set up the absolute position and size for your elements. There are alignment options and bounding box options so that when a player's name would overflow your layout the font gets smaller instead. Also works for images, where you can reserve a space, and the image will fit that space independent of image size or proportions
+- We recommend not using OBS image sources in order to display character assets in your overlay. Instead, we recommend using one of the specialized widgets, e.g. `character_line` or `character_gallery`, in order to be able to use all of the features of the software. Those widgets can be customized by editing the properties in the associated `index.js` file
