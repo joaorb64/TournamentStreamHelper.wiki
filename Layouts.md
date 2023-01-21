@@ -15,11 +15,12 @@ Note: Not all overlays support doubles/teams or games where you select multiple 
 
 ### scoreboard
 
-<details><summary>Designs for multiple games</summary>
+![Screenshot 2022-04-28 20-17-10](https://user-images.githubusercontent.com/7636440/167516975-d0ac35d8-fefa-4345-9f95-2ec23fdfa348.png)
+
+<details><summary>Other examples for multiple games</summary>
 
 ![Screenshot 2022-04-28 20-13-03](https://user-images.githubusercontent.com/7636440/167516941-d232ff0c-f583-4fec-bb4c-8f43d65438ef.png)
 ![Screenshot 2022-04-28 20-17-26](https://user-images.githubusercontent.com/7636440/167516972-5b939029-9b85-470e-91c3-4fafd183c783.png)
-![Screenshot 2022-04-28 20-17-10](https://user-images.githubusercontent.com/7636440/167516975-d0ac35d8-fefa-4345-9f95-2ec23fdfa348.png)
 ![Screenshot 2022-04-28 20-13-38](https://user-images.githubusercontent.com/7636440/167516981-e5ffb835-d5e9-4303-ab1b-734311efcdb7.png)
 ![Screenshot 2022-04-28 20-13-21](https://user-images.githubusercontent.com/7636440/167516990-7e6fdfd1-1848-4f60-920e-54312d615884.png)
 
@@ -30,70 +31,57 @@ Straightforward scoreboard. Has different HTMLs with differences in the overall 
 
 ### scoreboard_simple
 
-Designed for Smash Ultimate, also supports doubles.
-
-<details><summary>Preview</summary>
-
 ![Screenshot 2022-04-28 20-13-51](https://user-images.githubusercontent.com/7636440/167517051-60e2ab4b-5c91-4469-b18b-36ba61c1149c.png)
+
+<details><summary>More previews</summary>
+
 ![Screenshot 2022-04-28 20-31-15](https://user-images.githubusercontent.com/7636440/167517090-ff6aac2b-59ec-4b00-b8d6-07197ee2636a.png)
 
 
 </details>
 
+Designed for Smash Ultimate, also supports doubles.
+
+
 ### scoreboard_4by3
-
-Designed for 4:3 games, with elements on the sides. Has variations for adding player cameras instead of characters on the sides.
-
-<details><summary>Preview</summary>
 
 ![Screenshot 2022-04-28 20-15-19](https://user-images.githubusercontent.com/7636440/167517151-ebe390c5-916e-4fda-9241-974a01b136ff.png)
 
-</details>
+Designed for 4:3 games, with elements on the sides. Has variations for adding player cameras instead of characters on the sides.
 
 ### versus_screen
+
+![Screenshot 2022-04-28 20-22-22](https://user-images.githubusercontent.com/7636440/167524706-3222ba0d-1e0b-49a1-b28f-4d1efe9f643d.png)
 
 Shows characters and player data on both sides.
 
 Ideally used together with other widgets, such as `recent_sets`, `stage_strike`, `map` (add each one as a separate element in OBS and arrange them as you like)
 
-<details><summary>Preview</summary>
-
-![Screenshot 2022-04-28 20-22-22](https://user-images.githubusercontent.com/7636440/167524706-3222ba0d-1e0b-49a1-b28f-4d1efe9f643d.png)
-
-</details>
-
 ### ruleset
 
-Shows the current ruleset configuration. Has a separate simpler HTML, intended for printing.
-
-<details><summary>Preview</summary>
-
 ![Screenshot 2022-04-28 20-20-35](https://user-images.githubusercontent.com/7636440/167524988-59e0e079-68d0-40c7-9c9b-a7928cb96922.png)
+
+<details><summary>More previews</summary>
 
 ![Captura de tela de 2022-03-07 15-09-31](https://user-images.githubusercontent.com/7636440/157533061-78143327-2517-4a54-998a-58ebcf4cbb0d.png)
 
 </details>
 
+Shows the current ruleset configuration. Has a separate simpler HTML, intended for printing.
+
 ## Widgets
 ### stage_strike
 
-Shows the current stage strike state. You may have to either load a set with this data or open the stage strike app once for anything to show up. Experiment with different window sizes as the number of rows/columns will adapt to it (i.e. 2000x2000, 1000x1000, 500x500, ...).
-
-<details><summary>Example</summary>
-
 ![Screenshot 2022-03-07 15-44-49](https://user-images.githubusercontent.com/7636440/157533129-885d29f2-a926-49cf-ae27-c52b8ad2f2cf.png)
 
-</details>
+Shows the current stage strike state. You may have to either load a set with this data or open the stage strike app once for anything to show up. Experiment with different window sizes as the number of rows/columns will adapt to it (i.e. 2000x2000, 1000x1000, 500x500, ...).
+
 
 ### map
 
-Shows a map with each player's location and distance/estimated ping. The ping estimation is made using data from [wondernetwork](https://wondernetwork.com/) along with some distance to ping estimation formula I found on Reddit (lol). This is a very rough estimate, so take it easy.
-
-<details><summary>Example</summary>
-
 ![Screenshot 2022-03-07 16-04-21](https://user-images.githubusercontent.com/7636440/157533158-06499eb0-c37d-411b-807a-9016bf25cb03.png)
 
-</details>
+Shows a map with each player's location and distance/estimated ping. The ping estimation is made using data from [wondernetwork](https://wondernetwork.com/) along with some distance to ping estimation formula I found on Reddit (lol). This is a very rough estimate, so take it easy.
 
 ### character_gallery
 
@@ -105,7 +93,10 @@ For multi-character games, this overlay will show the player's selected characte
 
 ## Using OBS directly (or integrating with your existing layout)
 
+![Screenshot_1110](https://user-images.githubusercontent.com/1964201/213875511-61cf509e-7dbc-46a2-8f43-2906768db0e6.png)
+
 When you use the program, a directory `out` is created in the program's directory, containing the current program data. In OBS, when you create a `text` element, in its `properties`, there is an option to load the text from a text file. Redirect text elements to the text files and the images from `out` to have your overlay synced with the program's output.
+
 
 ### Tips
 
