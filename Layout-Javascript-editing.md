@@ -1,3 +1,7 @@
+### CharacterDisplay(element, settings, event)
+
+Sets for the DOM `element` to display character(s) using `settings` and tracking the update event `event`.
+
 |Property|Description|Example|
 |---|---|---|
 |source|Path to the team or player you want this element to track|`score.team.1` will track all players on team 1 from the scoreboard.|
