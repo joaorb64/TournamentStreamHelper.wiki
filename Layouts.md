@@ -5,6 +5,16 @@ There are sample overlays located in the `/layout/` directory. In OBS, add a Bro
 - Make sure to set the window size to 1920x1080 for the overlay samples
 - Make sure to set the browser element to hide when inactive and reload on scene change, or else you will get a quick flicker when the scene is changed, or the elements won't animate again on scene change
 
+### Editing settings
+
+You can find the global overlay settings in `/layout/settings.json`. Inside each layout directory, there can also be a local `settings.json`, which will override the global values.
+
+|Key|Description|Example|
+|---|---|---|
+|assets|Maps settings to game codes, or `default` if the game config doesn't exist. For all the options, see [settings](https://github.com/joaorb64/TournamentStreamHelper/wiki/Layout-Javascript-editing#characterdisplayelement-settings-event)|`{"ssbu": { "asset_key": "mural_art" }}` will have it load the asset "mural_art" for the game Super Smash Bros Ultimate (ssbu)|
+|automatic_theme|Sets the layout colors based on your `/layout/logo.png`||
+|japanese_transcription|Settings related to Japanese transcription. For more information see [Kuroshiro](https://kuroshiro.org/).||
+
 ### Theming
 
 All overlays access the CSS variables in `/layout/main.css`. It defines things like font, border-radius, background colors, text color, player colors, etc. When theming, you might wanna start from this one. There are also some alternative themes commented out, so you can just uncomment them to apply these themes.
