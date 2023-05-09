@@ -101,7 +101,17 @@ For multi-character games, this overlay will alternate between the player's sele
 
 For multi-character games, this overlay will show the player's selected characters in a line, adapting to the browser element size. Can also be used on OBS to show character images centered on their eyes when the asset supports it.
 
-## Using OBS directly (or integrating with your existing layout)
+## Acessing the layouts through the stage striking web server
+*Recommended for Vmix users*
+
+As of version 5.62, it is now possible to access the layouts through the stage striking web server using the followihg process:
+
+1. Find the IP address and port of the stage strike app at the bottom of the "Ruleset" tab  
+![Screenshot_1297](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/ae314f73-6746-4de8-98be-876b748e3c3d)
+2. Find the relative path to the layout you want to use, e.g. `layout/scoreboard/ssbultimate.html`
+3. The URL to your layout is `http://{ip}:{port}/{path}`. For instance: `http://192.168.1.100:5000/layout/scoreboard/ssbultimate.html`
+
+## Using OBS directly (or integrating with your existing image-based layout)
 
 ![Screenshot_1110](https://user-images.githubusercontent.com/1964201/213875511-61cf509e-7dbc-46a2-8f43-2906768db0e6.png)
 
