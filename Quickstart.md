@@ -24,14 +24,18 @@ Note: All games have one asset pack that has the basic data needed to use that g
 
 The program will auto-detect the game and get tournament and entrant data in the background.
 
+[set_tournament.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/b2112a3f-c9e0-4ebc-8e95-4192ebe345e3)
+
 From now on, you can either:
 * Use the `Select set` button
 * Use the `Get stream set` button
 * Manually fill in data, even though player data is automatically downloaded for auto-completition
 
+[load_set.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/be185ec1-70d2-4ab3-bc36-65e9f03ec92b)
+
 ### Streaming your own run in a tournament
 
-* On the top, set your `SmashGG ID`
-* Click the button to get tournament & set from SmashGG
+* On the top, set your `StartGG ID`
+* Click the button to get tournament & set from StartGG
 
 If the tournament uses another tournament provider, you may `Set Tournament` and then use the button at the bottom to set your user and automatically get your current set.
