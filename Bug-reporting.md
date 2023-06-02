@@ -1,2 +1,2 @@
 Please report any bugs you find in the [issues](https://github.com/joaorb64/TournamentStreamHelper/issues) page.
-You may also find the program's logs in `assets/log.txt` and `assets/log_error.txt`. Please include those on your bug report!
+You may also find the program's logs in `assets/log.txt` and `assets/log_error.txt`. Please include those on your bug report, as well as the `out/program_state.json` file!
