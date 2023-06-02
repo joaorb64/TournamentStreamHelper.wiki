@@ -5,6 +5,8 @@
 * **Windows**: Open `TSH.exe`
 * **Linux**: Run `TSH.sh`
 
+[download.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/395c94f9-0a82-489b-a0ab-2dedaccfcfc0)
+
 ### Download game assets
 
 * Click the menu button, select `Download assets`
@@ -12,6 +14,8 @@
 * Download the needed game's assets one by one
 
 Note: All games have one asset pack that has the basic data needed to use that game. Some also have Stage assets that are needed to use the stage strike related features.
+
+[download_assets.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/1ba0f066-a8ac-4de4-b0f2-f90cc94ba3b3)
 
 ### Streaming a tournament
 
