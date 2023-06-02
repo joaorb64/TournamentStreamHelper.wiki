@@ -1,5 +1,7 @@
 Welcome to the TournamentStreamHelper wiki!
 
+# [Click here if you want to quickly get started](https://github.com/joaorb64/TournamentStreamHelper/wiki/Quickstart)
+
 ## TournamentStreamHelper
 
 TournamentStreamHelper, or TSH for short, is a software to help you stream game tournaments!
@@ -35,3 +37,7 @@ TournamentStreamHelper, or TSH for short, is a software to help you stream game 
 * challonge
 
 More providers can be supported in the future if there's enough interest.
+
+## Supported games
+
+The full list of supported games can be found [here](https://joaorb64.github.io/StreamHelperAssets/).
