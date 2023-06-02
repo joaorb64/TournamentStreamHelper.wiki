@@ -15,7 +15,7 @@
 
 Note: All games have one asset pack that has the basic data needed to use that game. Some also have Stage assets that are needed to use the stage strike related features.
 
-[download_assets.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/1ba0f066-a8ac-4de4-b0f2-f90cc94ba3b3)
+[download_assets.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/5e0f02de-2d05-4303-8d3a-9d8cf02ec902)
 
 ### Streaming a tournament
 
