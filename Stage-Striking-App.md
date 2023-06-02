@@ -25,6 +25,8 @@ You can now open this link in another device (example: Tablet) and use it. It wi
 
 Optionally, you can set up a short link to this same IP if you need the players to open the page on their own smartphones, in case you don't have a device available for the stream setup. For this you can use any online service such as bit.ly or others.
 
+[stage_strike.webm](https://github.com/joaorb64/TournamentStreamHelper/assets/7636440/25c92c68-0401-4a08-8f28-1d8528b66312)
+
 ## Extra features
 
 There is an included layout in `layout/ruleset` that shows the current configured ruleset.
