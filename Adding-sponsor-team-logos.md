@@ -1,5 +1,5 @@
 In order to add a sponsor/team icon:
-- Identify the sponsor/team name. Example:  `Liquid | Hungrybox` -> `Liquid`
+- Identify the sponsor/team name. Example:  `Liquid | Hungrybox` → `Liquid`
 - Place a `PNG` file inside `user_data/sponsor_logo/` in **UPPERCASE**. In our example, `LIQUID.png`
 - From now on, setting a player with this sponsor will also export the sponsor icon
 
