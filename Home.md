@@ -41,3 +41,15 @@ More providers can be supported in the future if there's enough interest.
 ## Supported games
 
 The full list of supported games can be found [here](https://joaorb64.github.io/StreamHelperAssets/).
+
+## Community resources
+
+### English
+
+### Brazilian Portuguese
+
+- Tutorial series by [Bruno ChrosS](https://www.youtube.com/@BrunoChrosS): https://www.youtube.com/playlist?list=PL03O-3dEcDqDjlCBaUo3-a6E42uNOTGMw
+
+### Japanese
+
+- Tutorial by [Jin](https://www.youtube.com/channel/UCn163ImDuh3GTtg7w-e9LVQ): https://www.youtube.com/watch?v=F0nDJoLVbdw
