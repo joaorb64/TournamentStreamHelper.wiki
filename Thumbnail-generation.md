@@ -1,4 +1,4 @@
-![Dr  Doom-vs-Deadpool-2022-05-09-21-49-13](https://user-images.githubusercontent.com/1964201/167505225-55f69db9-6d47-4bf1-beaa-19d84fc67f92.png)
+![Dr Doom-vs-Deadpool-2024-01-09-08-48-33](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/b5908817-cd9c-4929-9ea2-8746144e01e4)
 
 *Example of thumbnail for Ultimate Marvel VS Capcom 3*
 
@@ -13,6 +13,30 @@ Using the thumbnail generator is very straightforward. To do so, open Tournament
 *Note: Teams are also supported by the generator*
 
 Once this is done, you just need to click the ![Screenshot_699](https://user-images.githubusercontent.com/1964201/161384478-ce901d92-fa36-4067-9fb6-0701711ef76e.png) button which is displayed at the top right of the scoreboard tab. After a short wait, your thumbnail should be available in the `out/thumbnails` folder in both JPG and PNG formats.
+
+As of v5.75, the program will also generate additional text files with the suffixes `_title.txt` and `_desc.txt`, which can be used as the title and description respectively of any individual VOD upload for said match.
+
+<details>
+
+<summary>Example of contents from the `_title.txt` and `_desc.txt` files respectively</summary>
+
+```
+[My Tourney] Winners Bracket - AM | Dr. Doom contre MARVEL | Deadpool
+```
+
+```
+MY TOURNEY
+Ultimate Marvel VS Capcom 3 - 1v1 - 06/01/2024
+Jeu : Ultimate Marvel VS Capcom 3
+
+Top 32 - Winners Bracket
+AM | Dr. Doom (Doctor Doom, Strider Hiryu, Albert Wesker) contre MARVEL | Deadpool (Deadpool, Taskmaster, MODOK)
+
+Commentateurs : DMC | Dante / DMC | Vergil
+Stream produit avec Tournament Stream Helper : https://github.com/joaorb64/TournamentStreamHelper/releases
+```
+
+</details>
 
 Please note that the thumbnail generation feature is capable of using eyesight data in order to position the assets in the thumbnail
 
@@ -99,18 +123,18 @@ Here are a few tips we can give you to help you with creating your own templates
 - The foreground needs to be a transparent PNG file.
 
 # Thumbnail examples
-![Zetterburn-vs-Mollo-2022-05-09-21-50-35](https://user-images.githubusercontent.com/1964201/167505369-cd4eda74-2a6e-4b77-abbf-54b4cf46a1a9.png)
+![Zetterburn-vs-Clairen-2024-01-09-08-53-01](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/461b062f-259b-45b1-ad0f-a1eee43ca0c1)
 
 *Example of thumbnail for Doubles in Rivals of Aether*
 
-![Spring Man-vs-Dr  Coyle-2022-05-09-21-53-48](https://user-images.githubusercontent.com/1964201/167505391-97ae730a-d580-481e-a441-c447b228374b.png)
+![Guile-vs-M Bison-2024-01-09-08-56-53](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/b0b9bf1c-3afb-40ee-8fc9-c3fc55b34619)
 
-*Example of thumbnail for a Crew Battle scenario in ARMS. Notice how the generator uses team names instead.*
+*Example of thumbnail for a Crew Battle scenario in Street Fighter The Movie (arcade game). Notice how the generator uses team names instead.*
 
-![Kazuya-vs-Heihachi-2022-05-09-21-54-26](https://user-images.githubusercontent.com/1964201/167505424-1f0b3f24-8b3e-4886-bd1f-38a28647807f.png)
+![Kazuya-vs-Heihachi-2024-01-09-08-58-26](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/a9e9a2f4-177e-4651-aa9f-011010b97e12)
 
 *Example of thumbnail for Tekken Tag Tournament 2, a team-based game with ratio systems*
 
-![Ky-vs-Testament-2022-05-09-21-55-22](https://user-images.githubusercontent.com/1964201/167505445-d6a48d79-4571-4c39-90c0-d3e2463486d0.png)
+![Ky-vs-Testament-2024-01-09-09-00-18](https://github.com/joaorb64/TournamentStreamHelper/assets/1964201/cd5b7ef1-d2c8-40b5-b635-913e04a417ff)
 
 *Example of thumbnail for Guilty Gear -STRIVE-, where we are using a different font and disabling phase display*
