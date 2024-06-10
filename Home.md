@@ -50,6 +50,10 @@ The full list of supported games can be found [here](https://joaorb64.github.io/
 
 - Tutorial series by [Bruno ChrosS](https://www.youtube.com/@BrunoChrosS): https://www.youtube.com/playlist?list=PL03O-3dEcDqDjlCBaUo3-a6E42uNOTGMw
 
+### French
+
+- Article by [Passion Versus](https://passionversus.fr/): https://passionversus.fr/posts/tuto-tsh
+
 ### Japanese
 
 - Tutorial by [Jin](https://www.youtube.com/channel/UCn163ImDuh3GTtg7w-e9LVQ): https://www.youtube.com/watch?v=F0nDJoLVbdw
