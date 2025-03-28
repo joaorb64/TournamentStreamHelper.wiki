@@ -15,6 +15,10 @@ You can find the global overlay settings in `/layout/settings.json`. Inside each
 |automatic_theme|Sets the layout colors based on your `/layout/logo.png`||
 |japanese_transcription|Settings related to Japanese transcription. For more information see [Kuroshiro](https://kuroshiro.org/).||
 
+#### Debugging tips
+
+- Always make sure the `settings.json` file is valid before trying to debug. You can do so in most IDEs, or using an online tool such as https://jsonformatter.curiousconcept.com/ or [DuckDuckGo's embedded validator](https://duckduckgo.com/?t=ffab&q=json+formatter)
+
 ### Theming
 
 All overlays access the CSS variables in `/layout/main.css`. It defines things like font, border-radius, background colors, text color, player colors, etc. When theming, you might wanna start from this one. There are also some alternative themes commented out, so you can just uncomment them to apply these themes.
