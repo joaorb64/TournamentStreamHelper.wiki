@@ -17,3 +17,8 @@ Sets for the DOM `element` to display character(s) using `settings` and tracking
 |slice_player|Used when you don't want to get all players from a team, in the format `[slice_start, slice_end]`|`[0, 1]` will get only the first player.|
 |slice_character|Used when you don't want to get all characters from each player, in the format `[slice_start, slice_end]`|`[0, 1]` will get only the first character for all players.|
 |use_dividers|Wether or not to use dividers between character elements|`true` will make it so all characters share the same container, using a "smart" positioning algorithm.|
+
+
+### Debugging tips
+
+- Always make sure the `settings.json` file is valid before trying to debug. You can do so in most IDEs, or using an online tool such as https://jsonformatter.curiousconcept.com/ or [DuckDuckGo's embedded validator](https://duckduckgo.com/?t=ffab&q=json+formatter)
