@@ -34,7 +34,6 @@ TournamentStreamHelper, or TSH for short, is a software to help you stream game 
 ## Supported tournament providers
 
 * start.gg
-* challonge
 
 More providers can be supported in the future if there's enough interest.
 
